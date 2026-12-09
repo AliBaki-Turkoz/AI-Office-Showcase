@@ -18,6 +18,10 @@ AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Farklı uzma
 
 *İş Panosu’ndan iki adım.*
 
+<img src="assets/ai-office-workflow.gif" alt="Doğal Ofis’te başlayan örnek görevin İş Panosu’nda adım adım tamamlanması" width="840">
+
+*Çalışan uygulamadan 11 saniyelik görev akışı.*
+
 ## İlk pilot · Şebekeden bağımsız güneş enerjisi
 
 Pilot, bir proje talebi ve kaynak belgelerinden ön boyutlandırma önerisi ve tek hat şeması taslağı üretmeyi araştırıyor. Taslak, varsayımların bir mühendis tarafından incelenmesi için başlangıç noktası sunuyor.

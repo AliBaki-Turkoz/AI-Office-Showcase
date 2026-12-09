@@ -18,6 +18,10 @@ The work board lets you see what each specialist has taken on and which steps ar
 
 *Two stages from the work board.*
 
+<img src="assets/ai-office-workflow.gif" alt="A sample task starts in the Natural Office view and its status updates in the Work Board" width="840">
+
+*An 11-second capture from the running application.*
+
 ## First pilot · Off-grid solar
 
 The pilot explores how a project brief and supporting documents can lead to a preliminary sizing proposal and a draft single-line diagram. The draft gives an engineer a starting point for checking the assumptions.
