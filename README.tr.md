@@ -2,17 +2,19 @@
 
 [English](README.md)
 
-**Bir mühendislik talebi yapay zekâ ekibine verildiğinde nasıl ilerler?**
+**Ekibinin işine göre kurulan bir yapay zekâ ofisi.**
 
-AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Farklı uzmanlık rolleri olan ajanlara iş verebilir, süreci inceleyebileceğin bir taslağa kadar takip edebilirsin.
+AI Ofis, farklı ekipler için yapılandırılabilen ve yerelde çalışabilen bir çalışma alanı. Her ofiste ajanların rolleri, kullanabilecekleri kaynak belgeler ve araç yetkileri ayrı belirlenir.
 
 <img src="assets/dogal-ofis-kesit.png" alt="Doğal Ofis planında raporu hazır olan üç ajanın çalışma odaları" width="840">
 
 *Çalışan uygulamadaki örnek bir görevden Doğal Ofis kesiti.*
 
-## İşin ilerleyişini takip et
+## Kurulum bir görevle başlar
 
-İş Panosu’nda hangi uzmanın neyi üstlendiğini ve hangi adımların tamamlandığını görebilirsin. Bir sonucu açtığında dayandığı belgeleri ve eksik girdileri görebilir, onay bekleyen kararları inceleyebilirsin.
+Pilot kurulumda ekibin düzenli yaptığı bir iş ve beklenen teslim belirlenir. Bir proje ekibi kaynak belgeleri inceletip eksik bilgilerin listesini çıkarabilir. Bir operasyon ekibi devir teslim özeti hazırlatabilir.
+
+İş Panosu’nda her adımı kimin üstlendiğini takip edebilirsin. Ekip, taslağı inceleyip işin ilerlemesi için gereken kararları onaylayabilir.
 
 <img src="assets/is-panosu-kesit.png" alt="İş Panosu’nda taslak hazırlama ve doğrulama görevlerinin tamamlandığını gösteren iki kart" width="680">
 
@@ -22,9 +24,9 @@ AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Farklı uzma
 
 *Çalışan uygulamadan 11 saniyelik görev akışı.*
 
-## İlk pilot · Şebekeden bağımsız güneş enerjisi
+## İlk pilot · Mühendislik
 
-Pilot, bir proje talebi ve kaynak belgelerinden ön boyutlandırma önerisi ve tek hat şeması taslağı üretmeyi araştırıyor. Taslak, varsayımların bir mühendis tarafından incelenmesi için başlangıç noktası sunuyor.
+İlk pilot şebekeden bağımsız bir güneş enerjisi projesinde yapıldı. Ajanlar, proje girdileri ve kaynak belgelerden bir ön boyutlandırma önerisi ve tek hat şeması taslağı hazırladı. Bu çıktılar mühendis incelemesine sunulan ön taslaklardır.
 
 ## Proje hakkında
 

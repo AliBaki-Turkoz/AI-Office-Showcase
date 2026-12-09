@@ -2,17 +2,19 @@
 
 [Türkçe](README.tr.md)
 
-**What happens when an engineering brief goes to a team of AI agents?**
+**An AI office set up for your team’s work.**
 
-AI Office is a local-first workspace where you can give an engineering brief to agents with distinct roles and follow the work through to a draft you can review.
+AI Office is a local-first workspace that can be configured for different teams. Each office has its own agent roles, source documents and tool permissions.
 
 <img src="assets/dogal-ofis-kesit.png" alt="Three agent workstations in the AI Office floor plan, each with a report ready" width="840">
 
 *Natural Office view, from a sample task in the running application.*
 
-## Follow the work
+## Start with one task
 
-The work board lets you see what each specialist has taken on and which steps are complete. When you open a result, you can check its supporting documents, see which inputs are missing, and review decisions that need your approval.
+A pilot setup starts with a recurring task and an agreed deliverable. A project team might use its office to review source documents and flag missing inputs. An operations team might use it to prepare a handover brief.
+
+The Work Board shows who is handling each step. Your team can review the draft and approve decisions before the work moves forward.
 
 <img src="assets/is-panosu-kesit.png" alt="Two work board cards show completed drafting and verification tasks" width="680">
 
@@ -22,9 +24,9 @@ The work board lets you see what each specialist has taken on and which steps ar
 
 *An 11-second capture from the running application.*
 
-## First pilot · Off-grid solar
+## First pilot · Engineering
 
-The pilot explores how a project brief and supporting documents can lead to a preliminary sizing proposal and a draft single-line diagram. The draft gives an engineer a starting point for checking the assumptions.
+The first pilot used an off-grid solar project. The agents worked from the project inputs and source documents to prepare a preliminary sizing proposal and a draft single-line diagram. The outputs are intended for review by an engineer.
 
 ## About the project
 
