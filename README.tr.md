@@ -2,25 +2,25 @@
 
 [English](README.md)
 
-**Bir yapay zekâ ekibi mühendislik talebinden nasıl bir taslak çıkarabilir? Yaptığı işi nasıl kontrol edersin?**
+**Bir mühendislik talebi yapay zekâ ekibine verildiğinde nasıl ilerler?**
 
-AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Uzman rollere sahip ajanlara bir iş verip inceleyebileceğin bir taslağa kadar ilerleyişi takip edebilirsin.
+AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Farklı uzmanlık rolleri olan ajanlara iş verebilir, süreci inceleyebileceğin bir taslağa kadar takip edebilirsin.
 
-<img src="assets/ai-office-cover.jpg" alt="Buzlu camın arkasından sıcak ışık yayılan bir mimari maketin temsili görseli" width="840">
+<img src="assets/dogal-ofis-kesit.png" alt="Doğal Ofis planında raporu hazır olan üç ajanın çalışma odaları" width="840">
 
-*Temsili görsel.*
+*Çalışan uygulamadaki örnek bir görevden Doğal Ofis kesiti.*
 
-## İlk bakışta
+## İşin ilerleyişini takip et
 
-- **Her ajana bir rol ver.** Aynı projede planlama, taslak hazırlama ve inceleme farklı sorumluluklara ayrılabilir.
-- **Dayanağına in.** Bir bulgunun hangi belgeye dayandığını ve hangi girdilerin hâlâ yanıt beklediğini gör.
-- **Kararı sen ver.** İşin hangi aşamada olduğunu takip et, sonucu etkileyen kararları ilerlemeden önce incele.
+İş Panosu’nda hangi uzmanın neyi üstlendiğini ve hangi adımların tamamlandığını görebilirsin. Bir sonucu açtığında dayandığı belgeleri ve eksik girdileri görebilir, onay bekleyen kararları inceleyebilirsin.
+
+<img src="assets/is-panosu-kesit.png" alt="İş Panosu’nda taslak hazırlama ve doğrulama görevlerinin tamamlandığını gösteren iki kart" width="680">
+
+*İş Panosu’ndan iki adım.*
 
 ## İlk pilot · Şebekeden bağımsız güneş enerjisi
 
-Bir yapay zekâ ekibi proje talebini ve kaynak belgeleri kullanarak ön boyutlandırma önerisi ve tek hat şeması taslağı hazırlayabilir mi? Pilot, bu soruyla birlikte taslak mühendise ulaşmadan önce eksik girdilerin nasıl görünür kılınacağını araştırıyor. Çıktılar ön taslak niteliğinde ve mühendis incelemesi gerektiriyor.
-
-<img src="assets/ai-office-evidence.jpg" alt="Katmanlı eskiz kâğıtları ve metal çizim ağırlığının temsili görseli" width="560">
+Pilot, bir proje talebi ve kaynak belgelerinden ön boyutlandırma önerisi ve tek hat şeması taslağı üretmeyi araştırıyor. Taslak, varsayımların bir mühendis tarafından incelenmesi için başlangıç noktası sunuyor.
 
 ## Proje hakkında
 

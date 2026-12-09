@@ -2,28 +2,28 @@
 
 [Türkçe](README.tr.md)
 
-**What could an AI team turn an engineering brief into, and how would you check its work?**
+**What happens when an engineering brief goes to a team of AI agents?**
 
-AI Office is a local-first workspace for AI-assisted engineering. Give a team of specialized agents an assignment and follow it through to a draft you can review.
+AI Office is a local-first workspace where you can give an engineering brief to agents with distinct roles and follow the work through to a draft you can review.
 
-<img src="assets/ai-office-cover.jpg" alt="Concept illustration of a small architectural model with warm light behind frosted glass" width="840">
+<img src="assets/dogal-ofis-kesit.png" alt="Three agent workstations in the AI Office floor plan, each with a report ready" width="840">
 
-*Concept illustration.*
+*Natural Office view, from a sample task in the running application.*
 
-## A look inside the idea
+## Follow the work
 
-- **Give each agent a role.** Planning, drafting and review can have different responsibilities on the same project.
-- **Follow the evidence.** Find the source behind a finding and see which inputs still need an answer.
-- **Keep decisions in your hands.** See where the work stands and review consequential decisions before they move forward.
+The work board lets you see what each specialist has taken on and which steps are complete. When you open a result, you can check its supporting documents, see which inputs are missing, and review decisions that need your approval.
 
-## The first case · Off-grid solar
+<img src="assets/is-panosu-kesit.png" alt="Two work board cards show completed drafting and verification tasks" width="680">
 
-Could an AI team use a project brief and supporting documents to prepare a first-pass sizing proposal and a draft single-line diagram? The pilot explores that question, including how to surface missing inputs before the engineer reviews the draft. Outputs are preliminary and require an engineer’s review.
+*Two stages from the work board.*
 
-<img src="assets/ai-office-evidence.jpg" alt="Concept illustration of layered tracing sheets and a metal drafting weight" width="560">
+## First pilot · Off-grid solar
+
+The pilot explores how a project brief and supporting documents can lead to a preliminary sizing proposal and a draft single-line diagram. The draft gives an engineer a starting point for checking the assumptions.
 
 ## About the project
 
 AI Office is a personal project by **Ali Baki Türköz**. I defined the product concept, high-level architecture and development stages. Codex generated the implementation.
 
-For a conversation about the pilot or the product decisions, reach me through my [GitHub profile](https://github.com/AliBaki-Turkoz).
+To discuss the pilot or the product decisions, reach me through my [GitHub profile](https://github.com/AliBaki-Turkoz).
