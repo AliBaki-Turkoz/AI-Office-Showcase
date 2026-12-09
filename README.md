@@ -2,18 +2,28 @@
 
 [Türkçe](README.tr.md)
 
-**An engineering workspace for handing work to an AI team and reviewing it before it becomes a deliverable.**
+**What could an AI team turn an engineering brief into, and how would you check its work?**
 
-AI Office explores how several AI agents can contribute to one engineering project while keeping decisions, evidence, and review in one place. Each agent has a defined role, and the project owner reviews consequential steps and decides what moves forward.
+AI Office is a local-first workspace for AI-assisted engineering. Give a team of specialized agents an assignment and follow it through to a draft you can review.
 
-## A first use case
+<img src="assets/ai-office-cover.jpg" alt="Concept illustration of a small architectural model with warm light behind frosted glass" width="840">
 
-The pilot explores preliminary planning for an off-grid solar installation. Start with project inputs, develop a first-pass sizing proposal, and assemble a draft single-line diagram for an engineer to review. The pilot is in development. The outputs are preliminary and require engineering review.
+*Concept illustration.*
 
-## What I contributed
+## A look inside the idea
 
-I defined the product idea, the high-level architecture, and the development stages. Codex generated the implementation. AI Office is a personal project by Ali Baki Türköz.
+- **Give each agent a role.** Planning, drafting and review can have different responsibilities on the same project.
+- **Follow the evidence.** Find the source behind a finding and see which inputs still need an answer.
+- **Keep decisions in your hands.** See where the work stands and review consequential decisions before they move forward.
 
-## About this repository
+## The first case · Off-grid solar
 
-This repository contains the public project overview. For a conversation about the use case or product decisions, reach me through my [GitHub profile](https://github.com/AliBaki-Turkoz).
+Could an AI team use a project brief and supporting documents to prepare a first-pass sizing proposal and a draft single-line diagram? The pilot explores that question, including how to surface missing inputs before the engineer reviews the draft. Outputs are preliminary and require an engineer’s review.
+
+<img src="assets/ai-office-evidence.jpg" alt="Concept illustration of layered tracing sheets and a metal drafting weight" width="560">
+
+## About the project
+
+AI Office is a personal project by **Ali Baki Türköz**. I defined the product concept, high-level architecture and development stages. Codex generated the implementation.
+
+For a conversation about the pilot or the product decisions, reach me through my [GitHub profile](https://github.com/AliBaki-Turkoz).

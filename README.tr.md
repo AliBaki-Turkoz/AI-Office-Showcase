@@ -1,19 +1,29 @@
-# AI Office
+# AI Ofis
 
 [English](README.md)
 
-**Bir mühendislik işini yapay zekâ ekibine devredip ortaya çıkan taslağı teslimden önce incelemek için bir çalışma alanı.**
+**Bir yapay zekâ ekibi mühendislik talebinden nasıl bir taslak çıkarabilir? Yaptığı işi nasıl kontrol edersin?**
 
-AI Office, birden fazla yapay zekâ ajanının aynı mühendislik projesine katkıda bulunurken kararların, dayanakların ve incelemenin tek yerde nasıl izlenebileceğini araştırıyor. Her ajanın belirli bir görevi var. Proje sahibi, sonucu etkileyen adımları inceliyor ve hangilerinin ilerleyeceğine karar veriyor.
+AI Ofis, yerelde çalışabilen bir mühendislik çalışma alanı. Uzman rollere sahip ajanlara bir iş verip inceleyebileceğin bir taslağa kadar ilerleyişi takip edebilirsin.
 
-## İlk kullanım senaryosu
+<img src="assets/ai-office-cover.jpg" alt="Buzlu camın arkasından sıcak ışık yayılan bir mimari maketin temsili görseli" width="840">
 
-Pilot çalışma, şebekeden bağımsız bir güneş enerjisi sisteminin ön tasarımına odaklanıyor. Proje girdilerinden hareketle bir ön boyutlandırma önerisi ve mühendisin inceleyebileceği bir tek hat şeması taslağı oluşturuluyor. Pilot geliştirme aşamasında. Çıktılar ön taslak niteliğinde ve mühendislik incelemesi gerektiriyor.
+*Temsili görsel.*
 
-## Benim katkım
+## İlk bakışta
 
-Ürün fikrini, üst düzey mimariyi ve geliştirme aşamalarını ben belirledim. Uygulama kodunu Codex üretti. AI Office, Ali Baki Türköz’ün kişisel projesidir.
+- **Her ajana bir rol ver.** Aynı projede planlama, taslak hazırlama ve inceleme farklı sorumluluklara ayrılabilir.
+- **Dayanağına in.** Bir bulgunun hangi belgeye dayandığını ve hangi girdilerin hâlâ yanıt beklediğini gör.
+- **Kararı sen ver.** İşin hangi aşamada olduğunu takip et, sonucu etkileyen kararları ilerlemeden önce incele.
 
-## Bu depo hakkında
+## İlk pilot · Şebekeden bağımsız güneş enerjisi
 
-Bu depo projenin herkese açık tanıtımını içeriyor. Kullanım senaryosu veya ürün kararları hakkında konuşmak için [GitHub profilimden](https://github.com/AliBaki-Turkoz) bana ulaşabilirsin.
+Bir yapay zekâ ekibi proje talebini ve kaynak belgeleri kullanarak ön boyutlandırma önerisi ve tek hat şeması taslağı hazırlayabilir mi? Pilot, bu soruyla birlikte taslak mühendise ulaşmadan önce eksik girdilerin nasıl görünür kılınacağını araştırıyor. Çıktılar ön taslak niteliğinde ve mühendis incelemesi gerektiriyor.
+
+<img src="assets/ai-office-evidence.jpg" alt="Katmanlı eskiz kâğıtları ve metal çizim ağırlığının temsili görseli" width="560">
+
+## Proje hakkında
+
+AI Ofis, **Ali Baki Türköz**’ün kişisel projesidir. Ürün fikrini, üst düzey mimariyi ve geliştirme aşamalarını ben belirledim. Uygulama kodunu Codex üretti.
+
+Pilot veya ürün kararları hakkında konuşmak için [GitHub profilimden](https://github.com/AliBaki-Turkoz) bana ulaşabilirsin.
